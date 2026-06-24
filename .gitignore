@@ -1,0 +1,30 @@
+# Generated output
+output/
+output_single/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Secrets / auth
+cookies.txt
+.env
+
+# Personal input (keep the .example, ignore the real one)
+input/urls.txt
+
+# Media
+*.mp4
+*.jpg
+*.jpeg
+*.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

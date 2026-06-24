@@ -1,0 +1,18 @@
+# reel-analyzer Python dependencies
+# Install with:  pip install -r requirements.txt
+#
+# NOTE: ffmpeg (and ffprobe) are NOT pip packages. Install them separately and
+#       make sure they are on your PATH. See README.md.
+
+# Video downloading (Instagram, YouTube, Facebook, and more via yt-dlp).
+# yt-dlp updates frequently to keep up with site changes; if downloads start
+# failing, upgrade with:  pip install -U yt-dlp
+yt-dlp==2024.12.13
+
+# Local speech-to-text (runs on your machine, no API calls).
+openai-whisper==20240930
+
+# Whisper's backend. The line below pulls the default build (may include CUDA).
+# For a smaller CPU-only install, instead run:
+#   pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1

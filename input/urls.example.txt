@@ -1,0 +1,8 @@
+# reel-analyzer input — one URL per line.
+# Supports Instagram Reels, YouTube videos/Shorts, and Facebook Reels.
+# Blank lines and lines starting with '#' are ignored.
+#
+# Copy this file to input/urls.txt and add your URLs, e.g.:
+# https://www.instagram.com/reel/XXXXXXXXXXX/
+# https://www.youtube.com/shorts/XXXXXXXXXXX
+# https://www.facebook.com/reel/XXXXXXXXXXX
